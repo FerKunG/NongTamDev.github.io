@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/login.css">
+      <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>NongTamDev</title>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">NongTam<span>Dev</span></div>
+    <ul class="nav-links">
+      <li><a href="page1.html">เส้นทางการเรียนรู้</a></li>
+      <li><a href="index.html">Home</a></li>
+    </ul>
+    <div class="nav-buttons">
+      <button class="btn primary"><a href="https://www.instagram.com/_st0m7/">Ccontact</a></button>
+    </div>
+  </nav>
+
+
+
+    <main>
+        <center>
+        <div class="box-login">
+            <div class="box">
+              <span class="borderline"></span>
+              <form name="myform" onsubmit="return myfunction()">
+                <h2>เข้าสู่ระแบบ</h2>
+                <div class="inputBox">
+                  <input type="text" name="uname" class="inputtext" autocomplete="off" placeholder="username">
+                  <span>ชื่อผู้ใช้</span>
+                  <i></i>
+                </div>
+                <div class="inputBox">
+                  <input type="password" name="pass" class="inputtext" autocomplete="off" placeholder="password">
+                  <span>รหัสผ่าน</span>
+                  <i></i>
+                </div>
+                <div class="links">
+                  <a href="#">Forgot Password</a>
+                  <a href="#">Signup</a>
+                </div>
+                <input type="submit" value="เข้าสู่ระแบบ">
+              </form>
+            </div>
+        </div>
+    </center>
+    </main>
+
+    <script>
+        function myfunction() {
+            var user = document.forms["myform"]["uname"].value;
+            var pass = document.forms["myform"]["pass"].value;
+        
+            if (user === "admin" && pass === "admin") {
+                window.location.href = "page1-login.html";
+                return false; // ป้องกัน form รีโหลด
+            } else {
+                document.getElementById("msg").innerHTML = "ชื่อผู้ใช้ หรือรหัสผ่านไม่ถูกต้อง";
+                return false;
+            }
+        }
+        </script>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h4>เลือกเรียนรู้</h4>
+      <ul>
+        <li><a href="#">คอร์สเรียน Free</a></li>
+        <li><a href="#">คอร์สเรียน NongTam+</a></li>
+        <li><a href="#">คอร์สเรียน Premium</a></li>
+        <li><a href="#">ความรู้ฟรีบน YouTube</a></li>
+      </ul>
+
+      <h4 class="mt">สำหรับสถานศึกษา</h4>
+      <ul>
+        <li><a href="#">คอร์สเรียนในราคาพิเศษ</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>บริการของเรา</h4>
+      <ul>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">In-house Training</a></li>
+        <li><a href="#">Business Edu Pass</a></li>
+        <li><a href="#">Media & Event</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>เกี่ยวกับ NongTam</h4>
+      <ul>
+        <li><a href="#">เกี่ยวกับองค์กร</a></li>
+        <li><a href="#">สมัครเป็นผู้สอน</a></li>
+      </ul>
+
+      <h4 class="mt">ศูนย์ช่วยเหลือ</h4>
+      <ul>
+        <li><a href="#">คำถามที่พบบ่อย</a></li>
+        <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+        <li><a href="#">นโยบายการคืนเงิน</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>สนใจข้อมูลเพิ่มเติมติดต่อ</h4>
+      <ul class="contact">
+        <li>📞 092-626-7689</li>
+        <li>💬 LINE: @NongTam</li>
+        <li>(จ - ศ 09.30 - 18.00 น.)</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <div class="left">
+      สงวนลิขสิทธิ์ © 2025 - บริษัท NongTam จำกัด
+    </div>
+    <div class="right">
+      นโยบายความเป็นส่วนตัว | ข้อกำหนดการใช้บริการ
+    </div>
+  </div>
+</footer>
+</body>
+</html>
