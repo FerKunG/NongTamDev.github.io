@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body{
+    font-family: "Kanit", sans-serif;
+background:#0f1b2b;
+color:white;
+margin:0;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #0b0b0f;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ffb400;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffb400;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.dark {
+  background: #1f1f25;
+  color: white;
+}
+
+.btn.primary {
+  background: #ffb400;
+  color: black;
+    ; a{
+        text-decoration: none;
+        color: #fff;
+    }
+}
+
+
+.container{
+display:flex;
+max-width:1200px;
+margin:auto;
+padding:40px;
+gap:40px;
+}
+
+.left{
+flex:2;
+}
+
+.right{
+flex:1;
+background:#16263b;
+padding:30px;
+border-radius:10px;
+height:fit-content;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+h3{
+margin-top:25px;
+}
+
+
+li{
+margin-bottom:8px;
+}
+
+.course-section{
+margin-top:25px;
+border-bottom:1px solid #2b3d55;
+padding-bottom:15px;
+}
+
+.price-btn{
+width:100%;
+background:#ffc107;
+border:none;
+padding:15px;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+margin:20px 0;
+}
+
+.price-btn:hover{
+background:#ffb300;
+}
+
+.info p{
+margin:10px 0;
+}
+
+.tag span{
+background:#ffc107;
+color:black;
+padding:6px 10px;
+border-radius:6px;
+margin-right:5px;
+font-size:14px;
+}
+
+.teacher{
+margin-top:25px;
+}
+
+.home-btn{
+display:inline-flex;
+align-items:center;
+gap:8px;
+
+padding:12px 22px;
+
+background:linear-gradient(135deg,#ffb300,#ffc107);
+
+color:#000;
+
+font-weight:600;
+
+border-radius:30px;
+
+text-decoration:none;
+
+box-shadow:0 6px 15px rgba(0,0,0,0.3);
+
+transition:all 0.3s ease;
+
+font-size:16px;
+}
+
+.home-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 20px rgba(0,0,0,0.4);
+
+background:linear-gradient(135deg,#ffc107,#ffd54f);
+
+}
